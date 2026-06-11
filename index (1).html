@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Agrosustentável — Site educacional interativo sobre sustentabilidade, agricultura consciente e preservação ambiental." />
+  <meta name="keywords" content="sustentabilidade, agricultura sustentável, preservação ambiental, recursos naturais, compostagem, rotação de culturas" />
+  <title>Agrosustentável — Educação para o Futuro do Planeta</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CABEÇALHO ========== -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+
+      <!-- Logo -->
+      <a href="#inicio" class="logo" aria-label="Agrosustentável — Página inicial">
+        <svg class="logo__icon" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <circle cx="18" cy="18" r="17" fill="#2d6a4f" />
+          <path d="M18 28 C18 28 9 20 9 13 A9 9 0 0 1 27 13 C27 20 18 28 18 28Z" fill="#52b788" />
+          <path d="M18 28 L18 16" stroke="#d8f3dc" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M18 20 Q22 17 24 13" stroke="#d8f3dc" stroke-width="1.2" stroke-linecap="round" fill="none" />
+          <path d="M18 23 Q14 21 12 17" stroke="#d8f3dc" stroke-width="1.2" stroke-linecap="round" fill="none" />
+        </svg>
+        <span class="logo__text">Agro<strong>sustentável</strong></span>
+      </a>
+
+      <!-- Botão hamburguer (mobile) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Navegação principal -->
+      <nav class="nav" id="mainNav" role="navigation" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio">Início</a></li>
+          <li><a class="nav__link" href="#sustentabilidade">Sustentabilidade</a></li>
+          <li><a class="nav__link" href="#agricultura">Agricultura</a></li>
+          <li><a class="nav__link" href="#quiz">Quiz</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio" aria-labelledby="heroTitle">
+      <div class="container hero__inner">
+
+        <div class="hero__content">
+          <span class="hero__eyebrow">Educação Ambiental</span>
+          <h1 class="hero__title" id="heroTitle">
+            Cultivar com <em>consciência</em> é semear o futuro
+          </h1>
+          <p class="hero__sub">
+            Aprenda sobre práticas agrícolas regenerativas, conservação dos recursos naturais e como cada escolha molda o planeta que deixamos para as próximas gerações.
+          </p>
+          <div class="hero__actions">
+            <a href="#quiz" class="btn btn--primary">Começar Quiz</a>
+            <a href="#sustentabilidade" class="btn btn--outline">Explorar Conteúdo</a>
+          </div>
+        </div>
+
+        <!-- Ilustração SVG — campo / sol / terra -->
+        <div class="hero__illustration" aria-hidden="true">
+          <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" class="hero__svg">
+            <!-- Céu -->
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#d8f3dc"/>
+                <stop offset="100%" stop-color="#b7e4c7"/>
+              </linearGradient>
+              <linearGradient id="soilGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#7f5539"/>
+                <stop offset="100%" stop-color="#5a3e28"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="320" fill="url(#skyGrad)" rx="16"/>
+
+            <!-- Sol -->
+            <circle cx="320" cy="60" r="38" fill="#f9c74f" opacity=".9"/>
+            <g stroke="#f9c74f" stroke-width="2.5" stroke-linecap="round" opacity=".6">
+              <line x1="320" y1="10" x2="320" y2="2"/>
+              <line x1="320" y1="118" x2="320" y2="110"/>
+              <line x1="270" y1="60" x2="262" y2="60"/>
+              <line x1="378" y1="60" x2="370" y2="60"/>
+              <line x1="284" y1="24" x2="279" y2="19"/>
+              <line x1="361" y1="101" x2="356" y2="96"/>
+              <line x1="356" y1="24" x2="361" y2="19"/>
+              <line x1="279" y1="101" x2="284" y2="96"/>
+            </g>
+
+            <!-- Colinas -->
+            <ellipse cx="100" cy="220" rx="160" ry="70" fill="#52b788" opacity=".8"/>
+            <ellipse cx="320" cy="240" rx="140" ry="60" fill="#40916c" opacity=".9"/>
+
+            <!-- Solo -->
+            <rect x="0" y="230" width="400" height="90" fill="url(#soilGrad)" rx="0"/>
+            <rect x="0" y="226" width="400" height="12" fill="#95d5b2" rx="4"/>
+
+            <!-- Plantas / brotos -->
+            <g fill="none" stroke="#1b4332" stroke-width="2" stroke-linecap="round">
+              <!-- Planta 1 -->
+              <line x1="80" y1="226" x2="80" y2="185"/>
+              <path d="M80 200 Q65 188 60 178" />
+              <path d="M80 210 Q95 198 100 188" />
+              <!-- Planta 2 -->
+              <line x1="160" y1="226" x2="160" y2="175"/>
+              <path d="M160 190 Q143 178 138 165" />
+              <path d="M160 205 Q177 193 182 180" />
+              <!-- Planta 3 (maior) -->
+              <line x1="240" y1="226" x2="240" y2="162"/>
+              <path d="M240 180 Q220 165 214 150" />
+              <path d="M240 195 Q260 180 266 165" />
+              <path d="M240 168 Q240 155 248 145" />
+              <!-- Planta 4 -->
+              <line x1="320" y1="226" x2="320" y2="180"/>
+              <path d="M320 195 Q305 183 300 172" />
+              <path d="M320 208 Q335 196 340 185" />
+            </g>
+
+            <!-- Folhas SVG nas plantas -->
+            <ellipse cx="60" cy="178" rx="10" ry="6" fill="#52b788" transform="rotate(-30,60,178)"/>
+            <ellipse cx="100" cy="188" rx="10" ry="6" fill="#52b788" transform="rotate(30,100,188)"/>
+            <ellipse cx="138" cy="165" rx="10" ry="6" fill="#52b788" transform="rotate(-25,138,165)"/>
+            <ellipse cx="182" cy="180" rx="10" ry="6" fill="#52b788" transform="rotate(25,182,180)"/>
+            <ellipse cx="214" cy="150" rx="12" ry="7" fill="#40916c" transform="rotate(-20,214,150)"/>
+            <ellipse cx="266" cy="165" rx="12" ry="7" fill="#40916c" transform="rotate(20,266,165)"/>
+            <ellipse cx="248" cy="145" rx="10" ry="6" fill="#40916c" transform="rotate(10,248,145)"/>
+            <ellipse cx="300" cy="172" rx="10" ry="6" fill="#52b788" transform="rotate(-30,300,172)"/>
+            <ellipse cx="340" cy="185" rx="10" ry="6" fill="#52b788" transform="rotate(30,340,185)"/>
+
+            <!-- Nuvens -->
+            <g fill="white" opacity=".75">
+              <ellipse cx="60" cy="55" rx="30" ry="16"/>
+              <ellipse cx="85" cy="48" rx="22" ry="14"/>
+              <ellipse cx="38" cy="52" rx="18" ry="12"/>
+            </g>
+            <g fill="white" opacity=".6">
+              <ellipse cx="200" cy="40" rx="24" ry="13"/>
+              <ellipse cx="220" cy="34" rx="18" ry="11"/>
+              <ellipse cx="182" cy="38" rx="14" ry="10"/>
+            </g>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== SEÇÃO SUSTENTABILIDADE ========== -->
+    <section class="section sustentabilidade" id="sustentabilidade" aria-labelledby="sustTitle">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Pilar 01</span>
+          <h2 class="section__title" id="sustTitle">Sustentabilidade Ambiental</h2>
+          <p class="section__desc">Entender os pilares da sustentabilidade é o primeiro passo para agir com responsabilidade no campo e na cidade.</p>
+        </div>
+
+        <div class="cards-grid" role="list">
+
+          <!-- Card 1: Solo -->
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="23" fill="#d8f3dc"/>
+                <path d="M8 34 Q16 26 24 30 Q32 34 40 26" stroke="#2d6a4f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <path d="M8 38 Q16 30 24 34 Q32 38 40 30" stroke="#52b788" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"/>
+                <circle cx="24" cy="20" r="5" fill="#52b788"/>
+                <line x1="24" y1="15" x2="24" y2="10" stroke="#2d6a4f" stroke-width="2" stroke-linecap="round"/>
+                <line x1="21" y1="17" x2="17" y2="13" stroke="#2d6a4f" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="27" y1="17" x2="31" y2="13" stroke="#2d6a4f" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Conservação do Solo</h3>
+            <p class="card__text">O solo é o alicerce da vida na Terra. Práticas como cobertura vegetal, plantio direto e adubação orgânica preservam a estrutura e os organismos que mantêm a fertilidade natural.</p>
+            <span class="card__tag">Fundamento</span>
+          </article>
+
+          <!-- Card 2: Água -->
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="23" fill="#d8f3dc"/>
+                <path d="M24 10 Q32 20 32 27 A8 8 0 0 1 16 27 Q16 20 24 10Z" fill="#52b788"/>
+                <path d="M20 27 Q22 31 26 29" stroke="#1b4332" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Uso Eficiente da Água</h3>
+            <p class="card__text">Irrigação por gotejamento, captação de água da chuva e reuso inteligente reduzem drasticamente o consumo hídrico, preservando rios, lençóis freáticos e ecossistemas aquáticos.</p>
+            <span class="card__tag">Recursos</span>
+          </article>
+
+          <!-- Card 3: Energia -->
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="23" fill="#d8f3dc"/>
+                <polygon points="26,10 14,26 24,26 22,38 34,22 24,22" fill="#f9c74f" stroke="#b5830a" stroke-width="1"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Energia Renovável</h3>
+            <p class="card__text">Solar, eólica e biogás proveniente de resíduos orgânicos transformam a propriedade rural em geradora de energia limpa, reduzindo emissões de carbono e custos operacionais.</p>
+            <span class="card__tag">Energia</span>
+          </article>
+
+          <!-- Card 4: Biodiversidade -->
+          <article class="card" role="listitem" tabindex="0">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="23" fill="#d8f3dc"/>
+                <!-- borboleta estilizada -->
+                <path d="M24 24 Q18 16 12 18 Q10 24 16 26 Q20 27 24 24Z" fill="#52b788"/>
+                <path d="M24 24 Q30 16 36 18 Q38 24 32 26 Q28 27 24 24Z" fill="#40916c"/>
+                <path d="M24 24 Q18 30 14 32 Q12 36 18 36 Q22 35 24 24Z" fill="#74c69d"/>
+                <path d="M24 24 Q30 30 34 32 Q36 36 30 36 Q26 35 24 24Z" fill="#52b788"/>
+                <circle cx="24" cy="24" r="2" fill="#1b4332"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Preservação da Biodiversidade</h3>
+            <p class="card__text">Corredores ecológicos, matas ciliares e reservas legais garantem o equilíbrio dos ecossistemas, protegendo polinizadores essenciais para a produção agrícola e a segurança alimentar.</p>
+            <span class="card__tag">Ecossistema</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SEÇÃO AGRICULTURA SUSTENTÁVEL ========== -->
+    <section class="section agricultura" id="agricultura" aria-labelledby="agriTitle">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Pilar 02</span>
+          <h2 class="section__title" id="agriTitle">Técnicas de Agricultura Sustentável</h2>
+          <p class="section__desc">Práticas milenares combinadas à ciência moderna constroem sistemas agrícolas resilientes e produtivos sem esgotar a natureza.</p>
+        </div>
+
+        <div class="tecnicas-grid">
+
+          <article class="tecnica-card">
+            <div class="tecnica-card__num" aria-hidden="true">01</div>
+            <div class="tecnica-card__body">
+              <svg class="tecnica-card__icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect x="2" y="18" width="8" height="8" rx="2" fill="#52b788"/>
+                <rect x="12" y="10" width="8" height="16" rx="2" fill="#40916c"/>
+                <rect x="22" y="14" width="8" height="12" rx="2" fill="#74c69d"/>
+                <path d="M4 17 Q8 10 16 10 Q24 10 28 14" stroke="#2d6a4f" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+              <h3>Rotação de Culturas</h3>
+              <p>Alternância de diferentes espécies vegetais em uma mesma área ao longo das estações. Quebra ciclos de pragas e doenças, melhora a estrutura do solo e otimiza o uso dos nutrientes de forma natural.</p>
+            </div>
+          </article>
+
+          <article class="tecnica-card">
+            <div class="tecnica-card__num" aria-hidden="true">02</div>
+            <div class="tecnica-card__body">
+              <svg class="tecnica-card__icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M4 28 L4 10 Q16 4 28 10 L28 28Z" fill="#52b788" opacity=".3"/>
+                <circle cx="10" cy="20" r="4" fill="#7f5539"/>
+                <circle cx="22" cy="16" r="3" fill="#95d5b2"/>
+                <path d="M8 14 Q14 8 22 10" stroke="#2d6a4f" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <path d="M16 22 Q20 18 26 20" stroke="#40916c" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+              <h3>Compostagem</h3>
+              <p>Transformação de resíduos orgânicos — folhas, restos de cozinha, esterco — em adubo rico e equilibrado. Reduz o descarte de lixo, elimina a necessidade de fertilizantes sintéticos e devolve nutrientes ao ciclo vivo do solo.</p>
+            </div>
+          </article>
+
+          <article class="tecnica-card">
+            <div class="tecnica-card__num" aria-hidden="true">03</div>
+            <div class="tecnica-card__body">
+              <svg class="tecnica-card__icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="16" cy="16" r="13" stroke="#52b788" stroke-width="2" fill="none"/>
+                <path d="M16 16 Q10 10 8 6" stroke="#40916c" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+                <path d="M16 16 Q22 10 24 6" stroke="#40916c" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+                <path d="M16 16 Q16 8 16 4" stroke="#2d6a4f" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="16" cy="20" r="4" fill="#52b788"/>
+                <path d="M12 24 Q14 28 20 26" stroke="#1b4332" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+              <h3>Agricultura Regenerativa</h3>
+              <p>Vai além da sustentabilidade: seu objetivo é restaurar ativamente os ecossistemas. Integra pastagem, árvores e cultivos (sistemas agroflorestais) e favorece a microbiota do solo para sequestrar carbono e recuperar terras degradadas.</p>
+            </div>
+          </article>
+
+          <article class="tecnica-card">
+            <div class="tecnica-card__num" aria-hidden="true">04</div>
+            <div class="tecnica-card__body">
+              <svg class="tecnica-card__icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="16" cy="12" r="5" fill="#74c69d"/>
+                <circle cx="8" cy="22" r="4" fill="#f9c74f" opacity=".8"/>
+                <path d="M12 17 Q10 20 10 22" stroke="#2d6a4f" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <circle cx="24" cy="24" r="3" fill="#52b788" opacity=".7"/>
+                <path d="M20 15 Q22 20 22 24" stroke="#40916c" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <path d="M8 18 Q14 14 20 14" stroke="#1b4332" stroke-width="1" fill="none" stroke-dasharray="2,2"/>
+              </svg>
+              <h3>Controle Biológico de Pragas</h3>
+              <p>Uso de predadores naturais, parasitoides e microrganismos benéficos para regular populações de pragas. Elimina a dependência de agrotóxicos, preserva polinizadores e mantém o equilíbrio ecológico da lavoura.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ESTATÍSTICAS ========== -->
+    <section class="section estatisticas" id="estatisticas" aria-labelledby="estatTitle">
+      <div class="container">
+        <div class="section__header section__header--light">
+          <span class="section__eyebrow section__eyebrow--light">Impacto Real</span>
+          <h2 class="section__title section__title--light" id="estatTitle">Agricultura Sustentável em Números</h2>
+        </div>
+
+        <div class="stats-grid" role="list">
+          <div class="stat-item" role="listitem">
+            <span class="stat-num" data-target="40" data-suffix="%" aria-label="40% de economia de água">0%</span>
+            <p class="stat-label">Economia de água com irrigação inteligente</p>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-num" data-target="60" data-suffix="%" aria-label="60% de redução de resíduos">0%</span>
+            <p class="stat-label">Redução de resíduos com compostagem</p>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-num" data-target="1200" data-suffix="+" aria-label="1200 espécies preservadas">0</span>
+            <p class="stat-label">Espécies protegidas em áreas agroflorestais</p>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-num" data-target="3" data-suffix="x" aria-label="3x mais rendimento">0</span>
+            <p class="stat-label">Mais rendimento com solo saudável</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== QUIZ ========== -->
+    <section class="section quiz-section" id="quiz" aria-labelledby="quizTitle">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Teste seu Conhecimento</span>
+          <h2 class="section__title" id="quizTitle">Quiz Agrosustentável</h2>
+          <p class="section__desc">10 perguntas sobre sustentabilidade e agricultura consciente. Veja o quanto você já sabe!</p>
+        </div>
+
+        <!-- Tela inicial do Quiz -->
+        <div class="quiz-wrapper" id="quizWrapper" role="region" aria-live="polite" aria-label="Quiz interativo">
+
+          <div class="quiz-start" id="quizStart">
+            <div class="quiz-start__icon" aria-hidden="true">🌱</div>
+            <h3>Pronto para começar?</h3>
+            <p>10 perguntas · Múltipla escolha · Resultado imediato</p>
+            <button class="btn btn--primary btn--lg" id="startQuizBtn">Iniciar Quiz</button>
+          </div>
+
+          <!-- Área de perguntas -->
+          <div class="quiz-play" id="quizPlay" hidden>
+            <div class="quiz-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="10" aria-label="Progresso do quiz">
+              <div class="quiz-progress__bar" id="progressBar"></div>
+            </div>
+            <div class="quiz-counter" id="quizCounter" aria-live="polite">Pergunta 1 de 10</div>
+
+            <div class="quiz-question-wrap">
+              <p class="quiz-question" id="quizQuestion"></p>
+              <ul class="quiz-options" id="quizOptions" role="list"></ul>
+            </div>
+
+            <div class="quiz-nav">
+              <button class="btn btn--outline" id="prevBtn" disabled>← Anterior</button>
+              <button class="btn btn--primary" id="nextBtn">Próxima →</button>
+            </div>
+          </div>
+
+          <!-- Resultado -->
+          <div class="quiz-result" id="quizResult" hidden>
+            <div class="quiz-result__icon" id="resultIcon" aria-hidden="true"></div>
+            <h3 class="quiz-result__title" id="resultTitle"></h3>
+            <p class="quiz-result__score" id="resultScore"></p>
+            <p class="quiz-result__msg" id="resultMsg"></p>
+            <button class="btn btn--primary btn--lg" id="restartBtn">Reiniciar Quiz</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="section contato" id="contato" aria-labelledby="contatoTitle">
+      <div class="container contato__inner">
+        <div class="section__header">
+          <span class="section__eyebrow">Fale Conosco</span>
+          <h2 class="section__title" id="contatoTitle">Entre em Contato</h2>
+          <p class="section__desc">Tem alguma dúvida, sugestão ou quer colaborar com nossa missão? Envie sua mensagem.</p>
+        </div>
+
+        <form class="contato-form" id="contatoForm" novalidate aria-label="Formulário de contato">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Seu nome" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="seu@email.com" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required aria-required="true">
+              <option value="">Selecione um assunto</option>
+              <option value="duvida">Dúvida sobre conteúdo</option>
+              <option value="parceria">Proposta de parceria</option>
+              <option value="sugestao">Sugestão de melhoria</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+          <div class="form-group form-group--full">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required aria-required="true"></textarea>
+          </div>
+          <div class="form-group form-group--full form-group--submit">
+            <button type="submit" class="btn btn--primary btn--lg">Enviar Mensagem</button>
+          </div>
+          <p class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__text logo__text--white">Agro<strong>sustentável</strong></span>
+        <p>Instituto Brasileiro de Educação Ambiental e Agricultura Responsável — IBEAAR</p>
+        <p>CNPJ: 12.345.678/0001-90 | Curitiba, PR — Brasil</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Links de navegação do rodapé">
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+          <li><a href="#agricultura">Agricultura</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contato">
+        <h3>Contato</h3>
+        <p>contato@agrosustentavel.org.br</p>
+        <p>(41) 3000-0000</p>
+        <p>Seg–Sex, 8h–18h</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2025 Agrosustentável — Todos os direitos reservados. Conteúdo educacional de uso livre para fins não comerciais.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
